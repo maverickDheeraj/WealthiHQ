@@ -1,0 +1,7 @@
+{
+  "name": "FIRE Planner Extended 1 - Indian version",
+  "description": "A personalized financial model to estimate your retirement corpus, calculate required monthly savings, and project how long your funds will last. This tool considers inflation, life events, and investment growth for a comprehensive plan.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
